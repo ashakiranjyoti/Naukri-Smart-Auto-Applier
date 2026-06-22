@@ -1,0 +1,19 @@
+{
+  "name": "naukri-auto-applier-v2",
+  "version": "2.0.0",
+  "description": "Smart Naukri Job Auto-Applier — 200 jobs, scoring, Google Sheets",
+  "scripts": {
+    "apply:smart": "playwright test tests/smartApply.spec.js --headed",
+    "apply:headless": "playwright test tests/smartApply.spec.js",
+    "profile:refresh": "playwright test tests/profileRefresh.spec.js --headed",
+    "daily:workflow": "playwright test tests/profileRefresh.spec.js tests/smartApply.spec.js --headed",
+    "report": "playwright show-report",
+    "debug:login": "playwright test tests/debugLogin.spec.js --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  }
+}

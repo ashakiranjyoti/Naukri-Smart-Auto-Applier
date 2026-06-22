@@ -1,0 +1,97 @@
+{
+  "user": {
+    "email": "your_emailid",
+    "password": "your_password"
+  },
+  "search": {
+    "keywords": [
+      "QA Automation Engineer Pune",
+      "Software Test Engineer Pune",
+      "SDET Pune",
+      "Playwright Tester Pune",
+      "Test Automation Engineer Pune",
+      "Manual Testing QA Pune",
+      "Selenium Automation Tester Pune",
+      "API Testing Engineer Pune"
+    ],
+    "location": "Pune",
+    "experienceMin": 2,
+    "experienceMax": 3,
+    "freshness": "15",
+    "maxPagesPerKeyword": 5,
+    "maxTotalJobs": 200,
+    "minScore": 40
+  },
+  "scoring": {
+    "titleKeywords": {
+      "QA": 20,
+      "Test": 15,
+      "SDET": 25,
+      "Automation": 20,
+      "Playwright": 30,
+      "Selenium": 15,
+      "Testing": 10,
+      "Quality": 10,
+      "Manual": 10,
+      "API": 15
+    },
+    "topCompanies": [
+      "TCS",
+      "Tata",
+      "Capgemini",
+      "Infosys",
+      "Wipro",
+      "Accenture",
+      "Cognizant",
+      "HCL",
+      "Tech Mahindra",
+      "LTI",
+      "Siemens",
+      "Barclays",
+      "Mastercard",
+      "Deloitte",
+      "Hexaware",
+      "EY",
+      "Globant",
+      "Synechron",
+      "Zensar",
+      "Mphasis"
+    ],
+    "locationBonus": 15,
+    "experienceBonus": 15,
+    "companyBonus": 20
+  },
+  "filters": {
+    "workMode": [
+      "Work from home",
+      "Hybrid",
+      "Work from office"
+    ],
+    "employmentType": [
+      "Full time"
+    ]
+  },
+  "googleSheet": {
+    "enabled": true,
+    "url": "YOUR_GOOGLE_SCRIPT_URL",
+    "note": "Get URL from: Google Sheet -> Extensions -> Apps Script -> Deploy -> Web App -> Copy /exec URL (NOT the /echo URL)"
+  },
+  "profile": {
+    "headlineEditorUrl": "",
+    "note": "If headline automation fails, open Resume Headline in the browser, copy the full URL from the address bar, paste it here, save, and re-run profile:refresh."
+  },
+  "options": {
+    "minScoreForChatbotAI": 70,
+    "takeScreenshots": true,
+    "retryFailedJobs": 2,
+    "delayBetweenJobs": [
+      2000,
+      3500
+    ],
+    "delayBetweenPages": [
+      2000,
+      3000
+    ]
+  },
+  "geminiApiKey": "geminiApiKey"
+}
